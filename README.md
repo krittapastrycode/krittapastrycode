@@ -21,7 +21,6 @@ Based in Bangkok · Open to remote roles
 
 | Project | Status | Link |
 |---------|--------|------|
-| 🎓 **TSEC** — Thai government scholarship platform · bilingual, Supabase RLS-gated admin console | Live | [tsec.info](https://tsec.info) |
 | 🔮 **HoroAcademy** — Astrology platform · 75,000 users · Laravel + Filament | Production | [horoacademy.com](https://www.horoacademy.com) |
 | 📊 **LogicIQ** — Subscription & billing system · Laravel + Filament | Production | [logiciq.io](https://logiciq.io) |
 | 🏠 **BaanTDee** — Real-estate marketplace · geo-search, subscriptions, Omise payments | In dev | — |
